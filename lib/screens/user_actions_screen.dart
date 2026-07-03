@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../models.dart';
+import '../models/models.dart';
 import 'posts_screen.dart';
 import 'albums_screen.dart';
 import 'todos_screen.dart';

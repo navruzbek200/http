@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../api_service.dart';
-import '../models.dart';
+import '../network/api_service.dart';
+import '../models/models.dart';
 
 class PhotosScreen extends StatefulWidget {
   final Album? album;
